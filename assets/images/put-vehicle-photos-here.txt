@@ -1,0 +1,1 @@
+Put vehicle photos here (e.g. axio.jpg), then type the file name in Admin > Vehicles > Edit.
